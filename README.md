@@ -1,39 +1,43 @@
-# PROYEK MIKROTIK KELAS 10 TJKT
+PROJEK MIKROTIK
 
-## Judul Proyek
-Implementasi Jaringan Hotspot Menggunakan MikroTik
+Judul
 
-## 1. Latar Belakang
-Proyek ini dibuat untuk mempelajari penggunaan perangkat MikroTik dalam pengelolaan jaringan komputer.
+Manajemen Bandwidth Menggunakan MikroTik
 
-## 2. Tujuan
+1. Latar Belakang
+
+Penggunaan internet membutuhkan pengaturan bandwidth agar kecepatan jaringan dapat dikelola dengan baik. MikroTik memiliki fitur untuk membatasi dan mengatur penggunaan bandwidth.
+
+2. Tujuan
+
 1. Memahami fungsi MikroTik.
-2. Mempelajari konfigurasi jaringan Hotspot.
-3. Memahami pembuatan akun pengguna.
-4. Mempelajari pengaturan bandwidth.
-5. Melakukan pengujian jaringan.
+2. Mengenal aplikasi Winbox.
+3. Mempelajari konfigurasi jaringan.
+4. Memahami fitur Simple Queue.
+5. Mengatur batas bandwidth pengguna.
+6. Menguji hasil konfigurasi.
 
-## 3. Alat dan Bahan
-- Router MikroTik
-- Komputer atau laptop
-- Kabel LAN
-- HP untuk pengujian
-- Aplikasi Winbox
+3. Alat dan Bahan
 
-## 4. Langkah-Langkah Pengerjaan
-1. Persiapan alat dan bahan.
-2. Membuat topologi jaringan.
-3. Menghubungkan perangkat.
-4. Konfigurasi jaringan MikroTik.
-5. Konfigurasi Hotspot.
-6. Pengujian jaringan.
+- Router MikroTik.
+- Komputer atau laptop.
+- Kabel LAN.
+- Aplikasi Winbox.
 
-## 5. Hasil Proyek
-Diisi setelah praktik selesai.
+4. Langkah-Langkah Pengerjaan
 
-## 6. Dokumentasi
-Berisi screenshot setiap tahap pengerjaan.
+1. Menyiapkan alat dan bahan.
+2. Menghubungkan komputer dengan MikroTik.
+3. Membuka aplikasi Winbox.
+4. Memeriksa konfigurasi jaringan.
+5. Mengatur bandwidth menggunakan Simple Queue.
+6. Melakukan pengujian.
+7. Mendokumentasikan hasil.
 
----
-Mata Pelajaran: MikroTik
-Kelas: X TJKT
+5. Hasil Projek
+
+Diisi setelah praktik konfigurasi selesai.
+
+6. Dokumentasi
+
+Berisi screenshot setiap tahapan pengerjaan.
