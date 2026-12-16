@@ -1,43 +1,47 @@
 PROJEK MIKROTIK
 
-Judul
+MANAJEMEN BANDWIDTH MENGGUNAKAN MIKROTIK
 
-Manajemen Bandwidth Menggunakan MikroTik
+---
 
-1. Latar Belakang
+1. Deskripsi Projek
 
-Penggunaan internet membutuhkan pengaturan bandwidth agar kecepatan jaringan dapat dikelola dengan baik. MikroTik memiliki fitur untuk membatasi dan mengatur penggunaan bandwidth.
+Projek ini membahas penerapan manajemen bandwidth menggunakan perangkat MikroTik. Konfigurasi dilakukan melalui aplikasi Winbox dengan memanfaatkan fitur Simple Queue untuk mengatur batas kecepatan jaringan.
 
-2. Tujuan
+2. Tujuan Projek
 
-1. Memahami fungsi MikroTik.
-2. Mengenal aplikasi Winbox.
-3. Mempelajari konfigurasi jaringan.
-4. Memahami fitur Simple Queue.
-5. Mengatur batas bandwidth pengguna.
-6. Menguji hasil konfigurasi.
+- Memahami fungsi dan penggunaan MikroTik.
+- Mengenal aplikasi Winbox.
+- Memahami konfigurasi jaringan.
+- Mempelajari fitur Simple Queue.
+- Mengatur batas bandwidth pengguna.
+- Menguji hasil konfigurasi jaringan.
 
 3. Alat dan Bahan
 
-- Router MikroTik.
-- Komputer atau laptop.
-- Kabel LAN.
-- Aplikasi Winbox.
+1. Router MikroTik.
+2. Komputer atau laptop.
+3. Kabel LAN.
+4. Aplikasi Winbox.
 
-4. Langkah-Langkah Pengerjaan
+4. Topologi Jaringan
 
-1. Menyiapkan alat dan bahan.
-2. Menghubungkan komputer dengan MikroTik.
+Topologi jaringan akan dibuat sebagai rancangan sebelum melakukan konfigurasi MikroTik.
+
+5. Tahapan Pengerjaan
+
+1. Persiapan alat dan bahan.
+2. Menghubungkan komputer dengan router MikroTik.
 3. Membuka aplikasi Winbox.
 4. Memeriksa konfigurasi jaringan.
-5. Mengatur bandwidth menggunakan Simple Queue.
-6. Melakukan pengujian.
-7. Mendokumentasikan hasil.
+5. Melakukan konfigurasi Simple Queue.
+6. Mengatur batas bandwidth.
+7. Melakukan pengujian konfigurasi.
 
-5. Hasil Projek
+6. Hasil Projek
 
-Diisi setelah praktik konfigurasi selesai.
+Bagian ini berisi hasil konfigurasi dan pengujian setelah praktik selesai.
 
-6. Dokumentasi
+7. Dokumentasi
 
-Berisi screenshot setiap tahapan pengerjaan.
+Dokumentasi berupa gambar dan screenshot dari setiap tahapan pengerjaan.
