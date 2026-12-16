@@ -1,21 +1,17 @@
 PROJEK MIKROTIK
 
-MANAJEMEN BANDWIDTH MENGGUNAKAN MIKROTIK
-
----
+IMPLEMENTASI KEAMANAN JARINGAN MENGGUNAKAN FIREWALL FILTER DAN ADDRESS LISTS PADA MIKROTIK
 
 1. Deskripsi Projek
 
-Projek ini membahas penerapan manajemen bandwidth menggunakan perangkat MikroTik. Konfigurasi dilakukan melalui aplikasi Winbox dengan memanfaatkan fitur Simple Queue untuk mengatur batas kecepatan jaringan.
+Projek ini membahas penerapan keamanan jaringan menggunakan MikroTik dengan memanfaatkan fitur Firewall Filter dan Address Lists untuk mengatur serta mengendalikan lalu lintas jaringan.
 
 2. Tujuan Projek
 
-- Memahami fungsi dan penggunaan MikroTik.
-- Mengenal aplikasi Winbox.
-- Memahami konfigurasi jaringan.
-- Mempelajari fitur Simple Queue.
-- Mengatur batas bandwidth pengguna.
-- Menguji hasil konfigurasi jaringan.
+- Memahami fungsi Firewall Filter.
+- Memahami penggunaan Address Lists.
+- Menerapkan aturan keamanan jaringan.
+- Menguji hasil konfigurasi firewall.
 
 3. Alat dan Bahan
 
@@ -26,22 +22,23 @@ Projek ini membahas penerapan manajemen bandwidth menggunakan perangkat MikroTik
 
 4. Topologi Jaringan
 
-Topologi jaringan akan dibuat sebagai rancangan sebelum melakukan konfigurasi MikroTik.
+Berisi rancangan topologi jaringan yang digunakan dalam projek.
 
 5. Tahapan Pengerjaan
 
 1. Persiapan alat dan bahan.
-2. Menghubungkan komputer dengan router MikroTik.
+2. Menghubungkan komputer dengan MikroTik.
 3. Membuka aplikasi Winbox.
-4. Memeriksa konfigurasi jaringan.
-5. Melakukan konfigurasi Simple Queue.
-6. Mengatur batas bandwidth.
-7. Melakukan pengujian konfigurasi.
+4. Membuat Address Lists.
+5. Mengatur Firewall Filter.
+6. Melakukan pengujian aturan firewall.
 
 6. Hasil Projek
 
-Bagian ini berisi hasil konfigurasi dan pengujian setelah praktik selesai.
+Berisi hasil konfigurasi dan pengujian keamanan jaringan.
 
 7. Dokumentasi
 
-Dokumentasi berupa gambar dan screenshot dari setiap tahapan pengerjaan.
+Berisi screenshot proses konfigurasi dan hasil pengujian.
+
+Status: Dalam tahap persiapan.
