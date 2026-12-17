@@ -1,30 +1,30 @@
-PROJEK MIKROTIK
+# PROJEK MIKROTIK
 
-IMPLEMENTASI KEAMANAN JARINGAN MENGGUNAKAN FIREWALL FILTER DAN ADDRESS LISTS PADA MIKROTIK
+## IMPLEMENTASI KEAMANAN JARINGAN MENGGUNAKAN FIREWALL FILTER DAN ADDRESS LISTS PADA MIKROTIK
 
-1. Deskripsi Projek
+### 1. Deskripsi Projek
 
 Projek ini membahas penerapan keamanan jaringan menggunakan MikroTik dengan memanfaatkan fitur Firewall Filter dan Address Lists untuk mengatur serta mengendalikan lalu lintas jaringan.
 
-2. Tujuan Projek
+### 2. Tujuan Projek
 
 - Memahami fungsi Firewall Filter.
 - Memahami penggunaan Address Lists.
 - Menerapkan aturan keamanan jaringan.
 - Menguji hasil konfigurasi firewall.
 
-3. Alat dan Bahan
+### 3. Alat dan Bahan
 
 1. Router MikroTik.
 2. Komputer atau laptop.
 3. Kabel LAN.
 4. Aplikasi Winbox.
 
-4. Topologi Jaringan
+### 4. Topologi Jaringan
 
 Berisi rancangan topologi jaringan yang digunakan dalam projek.
 
-5. Tahapan Pengerjaan
+### 5. Tahapan Pengerjaan
 
 1. Persiapan alat dan bahan.
 2. Menghubungkan komputer dengan MikroTik.
@@ -33,12 +33,12 @@ Berisi rancangan topologi jaringan yang digunakan dalam projek.
 5. Mengatur Firewall Filter.
 6. Melakukan pengujian aturan firewall.
 
-6. Hasil Projek
+### 6. Hasil Projek
 
 Berisi hasil konfigurasi dan pengujian keamanan jaringan.
 
-7. Dokumentasi
+### 7. Dokumentasi
 
 Berisi screenshot proses konfigurasi dan hasil pengujian.
 
-Status: Dalam tahap persiapan.
+**Status: Dalam tahap persiapan.**
