@@ -24,8 +24,6 @@ Projek ini membahas penerapan keamanan jaringan menggunakan MikroTik dengan mema
 
 Berisi rancangan topologi jaringan yang digunakan dalam projek.
 
-(https://github.com/user-attachments/assets/f55491f2-a121-4dd0-92a7-bb945d0bb753)
-
 ### 5. Tahapan Pengerjaan
 
 1. Persiapan alat dan bahan.
