@@ -32,6 +32,8 @@ Topologi yang digunakan sederhana, internet masuk ke ether1 MikroTik sebagai WAN
 
 Laptop client terhubung ke ether2 dan mendapat IP dari DHCP Server MikroTik. Dari laptop ini juga saya membuka Winbox untuk mengatur router.
 
+![Topologi Jaringan](IMG-20261221-WA7847.jpg)
+
 
 
 ### 5. Tahapan Pengerjaan
