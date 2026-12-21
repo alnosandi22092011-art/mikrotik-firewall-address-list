@@ -1,6 +1,6 @@
 # PROJEK MIKROTIK
 
-## IMPLEMENTASI KEAMANAN JARINGAN MENGGUNAKAN FIREWALL FILTER DAN ADDRESS LISTS PADA MIKROTIK
+## FIREWALL FILTER BERBASIS ADDRESS LIST UNTUK KEAMANAN LAN
 
 ### 1. Deskripsi Projek
 
@@ -23,7 +23,6 @@ Projek ini membahas penerapan keamanan jaringan menggunakan MikroTik dengan mema
 ### 4. Topologi Jaringan
 
 Berisi rancangan topologi jaringan yang digunakan dalam projek.
-![Topologi Jaringan](file_000000005ce88211a54003fd5c2edc59.png)
 
 ### 5. Tahapan Pengerjaan
 
@@ -41,5 +40,3 @@ Berisi hasil konfigurasi dan pengujian keamanan jaringan.
 ### 7. Dokumentasi
 
 Berisi screenshot proses konfigurasi dan hasil pengujian.
-
-**Status: Dalam tahap persiapan.**
